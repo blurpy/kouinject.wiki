@@ -1,1 +1,1 @@
-Welcome to the kouinject wiki!
+Documentation is available here: https://blurpy.github.io/kouinject-doc/
